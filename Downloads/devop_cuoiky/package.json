@@ -1,0 +1,19 @@
+{
+  "name": "devop-cuoiky-root",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "roots": [
+      "<rootDir>/tests"
+    ],
+    "moduleDirectories": [
+      "node_modules",
+      "<rootDir>/ci-cd-pipelines/backend/node_modules"
+    ]
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
